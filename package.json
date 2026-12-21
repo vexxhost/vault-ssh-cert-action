@@ -15,6 +15,6 @@
     "got": "^11.8.6"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0"
+    "@vercel/ncc": "^0.45.1"
   }
 }
